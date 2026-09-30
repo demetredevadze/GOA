@@ -1,18 +1,18 @@
 // 1)დაბეჭდე ყველა რიცხვი 1-დან 20-მდე.
 
-for (let i = 1; i <= 20; i++) {
+for (let i = 1; i < 20; i++) {
   console.log(i)
 }
 
 // 2)დაბეჭდე ყველა რიცხვი 30-დან 10-მდე.
 
-for (let o = 30; o >= 10; o--) {
+for (let o = 30; o > 10; o--) {
   console.log(o)
 }
 
 // 3)დაბეჭდე 10, 20, 30, ..., 100. (for loop ში i++ ის მაგივრად იქნება i+=10)
 
-for (let x = 10; x <= 100; x += 10) {
+for (let x = 10; x < 100; x += 10) {
   console.log(x)
 }
 
@@ -43,15 +43,9 @@ for (let k = 0; k < numbers.length; k++) {
 
 // დაბეჭდე ელემენტები ბოლოდან დასაწყისისკენ.
 
-
-
-// 6)et colors = ["Red", "Green", "Blue", "Black", "White"];
-
-// დაბეჭდე ელემენტები ბოლოდან დასაწყისისკენ.
-
 let colors = ["Red", "Green", "Blue", "Black", "White"]
 
-for (let k = colors.length; k >= 0; k++) {
+for (let k = colors.length -1; k > 0; k--) {
   console.log(colors[k])
 }
 
@@ -73,7 +67,7 @@ for (let k = 0; k < animals.length; k++) {
 
 // 8)დაბეჭდე ყველა რიცხვი 50-დან 100-მდე.
 
-for (let k = 50; k <= 100; k++) {
+for (let k = 50; k < 100; k++) {
   console.log(k)
 }
 
@@ -86,7 +80,7 @@ for (let k = 50; k <= 100; k++) {
 // ...
 // 60
 
-for (let k = 3; k <= 60; k += 3) {
+for (let k = 3; k < 60; k += 3) {
   console.log(k)
 }
 
