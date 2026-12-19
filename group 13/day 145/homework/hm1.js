@@ -63,8 +63,8 @@ console.log(product["price"])
 product.price = 2200
 product.brand = "Asus"
 product.stok = 15
-product.color = "black"
-console.log(product["color"])
+product["product color"] = "black"
+console.log(product["product color"])
 
 // 3)შექმენი ობიექტი car შემდეგი მონაცემებით:
 
